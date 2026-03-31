@@ -1,0 +1,3 @@
+id,email,fullName,role,regional,status
+admin@mv.com.br,admin@mv.com.br,Administrador Sistema,ADMIN,,active
+solicitante@mv.com.br,solicitante@mv.com.br,Solicitante Exemplo,SOLICITANTE,,active
